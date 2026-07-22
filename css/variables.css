@@ -1,37 +1,111 @@
-/* css/variables.css */
+/* ==========================================================================
+   DESIGN TOKENS — variables.css
+   Luxury minimal dark portfolio design system
+   ========================================================================== */
+
 :root {
-    /* Core Colors - Monochrome Luxury */
-    --color-bg: #050505;
-    --color-surface: #0a0a0a;
-    --color-surface-hover: #111111;
-    
-    --color-text-primary: #f2f2f2;
-    --color-text-secondary: #8a8a8a;
-    --color-text-muted: #555555;
-    
-    --color-border: rgba(255, 255, 255, 0.08);
-    --color-border-light: rgba(255, 255, 255, 0.15);
-    
-    /* Typography */
-    --font-primary: 'Inter', system-ui, -apple-system, sans-serif;
-    
-    /* Spacing & Layout */
-    --container-width: 1400px;
-    --container-padding: 5vw;
-    --section-spacing: 15vh;
-    
-    /* Transitions & Animations */
-    --ease-out: cubic-bezier(0.215, 0.61, 0.355, 1);
-    --ease-in-out: cubic-bezier(0.645, 0.045, 0.355, 1);
-    --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
-    --transition-slow: 0.8s var(--ease-editorial);
-    --transition-medium: 0.4s var(--ease-out);
-    --transition-fast: 0.2s var(--ease-out);
-    
-    /* Z-Index Hierarchy */
-    --z-background: -10;
-    --z-base: 1;
-    --z-navbar: 100;
-    --z-modal: 200;
-    --z-overlay: 999;
+  /* ── Background Colors ─────────────────────────────────────────────────── */
+  --c-bg: #050505;
+  --c-bg-raised: #0a0a0a;
+  --c-bg-card: #0c0c0c;
+  --c-bg-card-hover: #111111;
+  --c-bg-subtle: #080808;
+
+  /* ── Text Colors ────────────────────────────────────────────────────────── */
+  --c-text: #f0f0f0;
+  --c-text-2: #999999;
+  --c-text-3: #666666;
+  --c-text-4: #444444;
+  --c-text-5: #2a2a2a;
+
+  /* ── Border Colors ──────────────────────────────────────────────────────── */
+  --c-border: rgba(255, 255, 255, 0.06);
+  --c-border-hover: rgba(255, 255, 255, 0.12);
+  --c-border-active: rgba(255, 255, 255, 0.2);
+
+  /* ── Accent (warm gold — use sparingly) ─────────────────────────────────── */
+  --c-accent: #c8a96e;
+  --c-accent-dim: rgba(200, 169, 110, 0.15);
+
+  /* ── Typography ─────────────────────────────────────────────────────────── */
+  --f-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* ── Font Sizes (fluid) ─────────────────────────────────────────────────── */
+  --fs-display: clamp(4.5rem, 11vw, 10rem);
+  --fs-h1: clamp(2.5rem, 5vw, 4.5rem);
+  --fs-h2: clamp(2rem, 4vw, 3.5rem);
+  --fs-h3: clamp(1.25rem, 2vw, 1.75rem);
+  --fs-body: 1rem;
+  --fs-sm: 0.875rem;
+  --fs-caption: 0.75rem;
+  --fs-micro: 0.6875rem;
+
+  /* ── Font Weights ───────────────────────────────────────────────────────── */
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* ── Layout ─────────────────────────────────────────────────────────────── */
+  --container-max: 1200px;
+  --container-padding: clamp(1.5rem, 5vw, 3rem);
+  --section-spacing: clamp(100px, 15vh, 200px);
+
+  /* ── Border Radius ──────────────────────────────────────────────────────── */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --r-full: 100px;
+
+  /* ── Easing ─────────────────────────────────────────────────────────────── */
+  --ease-out: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ── Transitions ────────────────────────────────────────────────────────── */
+  --t-fast: 0.2s var(--ease-out);
+  --t-medium: 0.4s var(--ease-out);
+  --t-slow: 0.8s var(--ease-editorial);
+  --t-reveal: 1s var(--ease-editorial);
+
+  /* ── Z-Index Hierarchy ──────────────────────────────────────────────────── */
+  --z-bg: -10;
+  --z-base: 1;
+  --z-nav: 100;
+  --z-menu: 150;
+  --z-overlay: 999;
+
+  /* ── Theme transition ──────────────────────────────────────────────────── */
+  --theme-transition: background-color 0.4s var(--ease-out), color 0.4s var(--ease-out),
+    border-color 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out);
+}
+
+/* ==========================================================================
+   LIGHT THEME OVERRIDES
+   ========================================================================== */
+[data-theme="light"] {
+  /* ── Background Colors ─────────────────────────────────────────────────── */
+  --c-bg: #fafaf9;
+  --c-bg-raised: #f0f0ee;
+  --c-bg-card: #ffffff;
+  --c-bg-card-hover: #f5f5f3;
+  --c-bg-subtle: #f5f5f3;
+
+  /* ── Text Colors ────────────────────────────────────────────────────────── */
+  --c-text: #1a1a1a;
+  --c-text-2: #555555;
+  --c-text-3: #777777;
+  --c-text-4: #aaaaaa;
+  --c-text-5: #cccccc;
+
+  /* ── Border Colors ──────────────────────────────────────────────────────── */
+  --c-border: rgba(0, 0, 0, 0.08);
+  --c-border-hover: rgba(0, 0, 0, 0.15);
+  --c-border-active: rgba(0, 0, 0, 0.25);
+
+  /* ── Accent ─────────────────────────────────────────────────────────────── */
+  --c-accent: #a0884a;
+  --c-accent-dim: rgba(160, 136, 74, 0.12);
 }

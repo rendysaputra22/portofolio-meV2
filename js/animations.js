@@ -1,36 +1,47 @@
-// js/animations.js
+/* ==========================================================================
+   ANIMATIONS — animations.js
+   IntersectionObserver scroll reveal + hero entrance animations
+   ========================================================================== */
 
 function initAnimations() {
-    // Remove loading class to allow initial animations
-    document.body.classList.remove('is-loading');
+  // ── Element Collections ────────────────────────────────────────────────
+  var heroReveals = document.querySelectorAll('#hero .reveal');
+  var heroTexts = document.querySelectorAll('#hero .reveal-text');
+  var scrollReveals = document.querySelectorAll('section:not(#hero) .reveal');
 
-    // Intersection Observer for scroll animations
-    const observerOptions = {
-        root: null,
-        rootMargin: '0px 0px -10% 0px',
-        threshold: 0.1
-    };
+  // ── Hero Animations ────────────────────────────────────────────────────
+  // Trigger hero elements immediately with staggered delays
+  setTimeout(function() {
+    heroReveals.forEach(function(el) {
+      var delay = parseInt(el.dataset.delay || '0', 10);
+      el.style.transitionDelay = delay + 'ms';
+      el.classList.add('is-visible');
+    });
+    heroTexts.forEach(function(el) {
+      var delay = parseInt(el.dataset.delay || '0', 10);
+      el.style.transitionDelay = delay + 'ms';
+      el.classList.add('is-visible');
+    });
+  }, 100);
 
-    const observer = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                // Add active class
-                entry.target.classList.add('is-inview');
-                // Stop observing once animated
-                observer.unobserve(entry.target);
-            }
-        });
-    }, observerOptions);
+  // ── Scroll Reveal (IntersectionObserver) ───────────────────────────────
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        var el = entry.target;
+        var delay = parseInt(el.dataset.delay || '0', 10);
+        el.style.transitionDelay = delay + 'ms';
+        el.classList.add('is-visible');
+        observer.unobserve(el);
+      }
+    });
+  }, {
+    root: null,
+    rootMargin: '0px 0px -8% 0px',
+    threshold: 0.1
+  });
 
-    // Initial load animations (hero section)
-    setTimeout(() => {
-        const heroElements = document.querySelectorAll('#hero .js-animate');
-        heroElements.forEach(el => {
-            el.classList.add('is-inview');
-        });
-    }, 100);
-
-    // Scroll reveal animations
-    const scrollElements = document.querySelectorAll('section:not(#hero) .js-animate');
-    scrollElements.forEach(el => observer.observe(el));
+  scrollReveals.forEach(function(el) {
+    observer.observe(el);
+  });
 }

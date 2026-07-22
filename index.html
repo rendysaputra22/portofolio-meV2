@@ -1,234 +1,396 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Rendy Saputra - Solo Web Developer. Portfolio profesional memadukan fungsionalitas dan desain.">
-    <title>Rendy Saputra | Web Developer</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rendy Saputra — Solo Web Developer</title>
+  <meta name="description" content="Portfolio Rendy Saputra, seorang Solo Web Developer dari Indonesia. Menampilkan proyek unggulan seperti MyAnime.my.id dan SampPlay dengan fokus pada fungsionalitas, performa, dan kebersihan kode.">
 
-    <!-- Meta Open Graph -->
-    <meta property="og:title" content="Rendy Saputra | Web Developer">
-    <meta property="og:description" content="Portfolio eksklusif Rendy Saputra, Solo Web Developer.">
-    <meta property="og:type" content="website">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Rendy Saputra — Solo Web Developer">
+  <meta property="og:description" content="Portfolio Rendy Saputra, seorang Solo Web Developer dari Indonesia. Proyek unggulan: MyAnime.my.id dan SampPlay.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rendysaputra22.github.io">
+  <meta property="og:image" content="https://i.ibb.co.com/HDnJTB3r/20260628-100614.png">
 
-    <!-- Fonts: Inter for Clean Editorial Aesthetic -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rendy Saputra — Solo Web Developer">
+  <meta name="twitter:description" content="Portfolio Rendy Saputra, seorang Solo Web Developer dari Indonesia. Proyek unggulan: MyAnime.my.id dan SampPlay.">
+  <meta name="twitter:image" content="https://i.ibb.co.com/HDnJTB3r/20260628-100614.png">
 
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="css/variables.css">
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/layout.css">
-    <link rel="stylesheet" href="css/components.css">
-    <link rel="stylesheet" href="css/animation.css">
-    <link rel="stylesheet" href="css/responsive.css">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%23050505'/%3E%3Ctext x='50' y='56' font-family='system-ui,sans-serif' font-size='42' font-weight='700' fill='%23f0f0f0' text-anchor='middle' dominant-baseline='middle'%3ERS%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rendy Saputra",
+    "jobTitle": "Solo Web Developer",
+    "url": "https://github.com/rendysaputra22",
+    "email": "rendisaputrasaputra389@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "Indonesia"
+    },
+    "sameAs": [
+      "https://github.com/rendysaputra22",
+      "https://instagram.com/strange_creatures22"
+    ],
+    "knowsAbout": ["Python", "Node.js", "PHP", "Flask", "REST APIs", "Git", "HTML5", "CSS3", "JavaScript"]
+  }
+  </script>
 </head>
-<body class="is-loading">
-    <!-- Texture Overlay -->
-    <div class="texture-overlay" aria-hidden="true"></div>
-
-    <!-- Background Ambient Glow -->
-    <div class="ambient-glow" aria-hidden="true"></div>
-
-    <!-- Navigation -->
-    <nav class="navbar js-navbar" aria-label="Main Navigation">
-        <div class="navbar__container">
-            <a href="#hero" class="navbar__brand" aria-label="Go to homepage">RENDY</a>
-            <div class="navbar__menu">
-                <a href="#about" class="navbar__link">About</a>
-                <a href="#projects" class="navbar__link">Selected Works</a>
-                <a href="#skills" class="navbar__link">Expertise</a>
-                <a href="#contact" class="navbar__link">Contact</a>
-            </div>
-            <button class="navbar__toggle js-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
-                <span class="navbar__toggle-line"></span>
-                <span class="navbar__toggle-line"></span>
-            </button>
-        </div>
-    </nav>
-
-    <!-- Mobile Menu -->
-    <div class="mobile-menu js-mobile-menu" aria-hidden="true">
-        <div class="mobile-menu__inner">
-            <a href="#about" class="mobile-menu__link">About</a>
-            <a href="#projects" class="mobile-menu__link">Selected Works</a>
-            <a href="#skills" class="mobile-menu__link">Expertise</a>
-            <a href="#contact" class="mobile-menu__link">Contact</a>
-        </div>
+<body>
+  <!-- Preloader / Intro Animation -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__words" id="preloader-words">
+      <span class="preloader__word">Halo</span>
+      <span class="preloader__word">Hello</span>
+      <span class="preloader__word">Hallo</span>
+      <span class="preloader__word">こんにちは</span>
+      <span class="preloader__word">Bonjour</span>
     </div>
+  </div>
 
-    <main>
-        <!-- Hero Section -->
-        <section id="hero" class="section hero">
-            <div class="container hero__container">
-                <p class="hero__subtitle js-animate" data-animation="fade-up">PORTFOLIO — 2026</p>
-                <h1 class="hero__title">
-                    <span class="hero__title-line">
-                        <span class="js-animate" data-animation="slide-up">RENDY</span>
-                    </span>
-                    <span class="hero__title-line">
-                        <span class="js-animate" data-animation="slide-up" style="transition-delay: 0.1s;">SAPUTRA</span>
-                    </span>
-                </h1>
-                <p class="hero__role js-animate" data-animation="fade-up" style="transition-delay: 0.2s;">
-                    Solo Web Developer crafting premium web integrations
-                </p>
-                <div class="hero__cta js-animate" data-animation="fade-up" style="transition-delay: 0.3s;">
-                    <a href="#projects" class="btn btn--outline">View Projects</a>
-                </div>
-            </div>
-            <div class="hero__scroll js-animate" data-animation="fade-up" style="transition-delay: 0.6s;" aria-hidden="true">
-                <span class="hero__scroll-text">SCROLL</span>
-                <div class="hero__scroll-line">
-                    <div class="hero__scroll-indicator"></div>
-                </div>
-            </div>
-        </section>
+  <!-- Background Effects -->
+  <div class="bg-noise" aria-hidden="true"></div>
+  <div class="bg-vignette" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
 
-        <!-- About Section -->
-        <section id="about" class="section about">
-            <div class="container about__container">
-                <div class="about__header js-animate" data-animation="fade-up">
-                    <h2 class="section-title">Redefining <br> Digital Experiences.</h2>
-                </div>
-                <div class="about__content js-animate" data-animation="fade-up" style="transition-delay: 0.1s;">
-                    <p class="text-lead">
-                        Aku adalah seorang developer web solo. Berfokus pada aspek fungsionalitas, performa, dan kebersihan kode, saya membangun solusi web yang adaptif, terstruktur dengan rapi, serta siap diimplementasikan untuk berbagai macam skenario kebutuhan.
-                    </p>
-                    <div class="about__details">
-                        <div class="about__detail-item">
-                            <span class="detail-label">Role</span>
-                            <span class="detail-value">Solo Developer</span>
-                        </div>
-                        <div class="about__detail-item">
-                            <span class="detail-label">Focus</span>
-                            <span class="detail-value">Web Integration & Performance</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <!-- Navigation -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Home">RS</a>
+      <div class="nav__links">
+        <a href="#about" class="nav__link" data-section="about">About</a>
+        <a href="#projects" class="nav__link" data-section="projects">Work</a>
+        <a href="#skills" class="nav__link" data-section="skills">Skills</a>
+        <a href="#experience" class="nav__link" data-section="experience">Journey</a>
+        <a href="#contact" class="nav__link" data-section="contact">Contact</a>
+      </div>
+      <div class="nav__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
 
-        <!-- Projects Section -->
-        <section id="projects" class="section projects">
-            <div class="container">
-                <div class="section-header js-animate" data-animation="fade-up">
-                    <span class="section-subtitle">01 / SHOWCASE</span>
-                    <h2 class="section-title section-title--small">Selected Works</h2>
-                </div>
-                
-                <div class="projects__grid js-projects-container">
-                    <!-- Project 1 -->
-                    <article class="project-card js-animate" data-animation="fade-up">
-                        <div class="project-card__visual">
-                            <img src="https://i.ibb.co.com/HDnJTB3r/20260628-100614.png" alt="MyAnime Web Interface" class="project-card__image" loading="lazy">
-                            <span class="badge badge--floating">LIVE</span>
-                        </div>
-                        <div class="project-card__content">
-                            <h3 class="project-card__title">MyAnime.my.id</h3>
-                            <div class="project-card__tags">
-                                <span class="tag">Python</span>
-                                <span class="tag">Flask Framework</span>
-                                <span class="tag">Streaming UI</span>
-                            </div>
-                            <p class="project-card__desc">
-                                Platform pangkalan data dan streaming khusus yang dirancang untuk penggemar anime. Dibangun secara mandiri menawarkan pengalaman penelusuran yang sangat responsif, antarmuka yang bersih, dan latensi minimum.
-                            </p>
-                            <a href="https://myanime.my.id" target="_blank" rel="noopener noreferrer" class="link-action">Visit Live Site</a>
-                        </div>
-                    </article>
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <a href="#about" class="mobile-menu__link">About</a>
+      <a href="#projects" class="mobile-menu__link">Work</a>
+      <a href="#skills" class="mobile-menu__link">Skills</a>
+      <a href="#experience" class="mobile-menu__link">Journey</a>
+      <a href="#contact" class="mobile-menu__link">Contact</a>
+    </div>
+  </div>
 
-                    <!-- Project 2 -->
-                    <article class="project-card project-card--reverse js-animate" data-animation="fade-up">
-                        <div class="project-card__visual">
-                            <img src="https://i.ibb.co.com/GgHjXjv/https-sampplay-my-id.png" alt="SampPlay Dashboard" class="project-card__image" loading="lazy">
-                            <span class="badge badge--floating">UTILITY</span>
-                        </div>
-                        <div class="project-card__content">
-                            <h3 class="project-card__title">SampPlay</h3>
-                            <div class="project-card__tags">
-                                <span class="tag">Python Backend</span>
-                                <span class="tag">Flask API</span>
-                                <span class="tag">700+ Pengguna</span>
-                            </div>
-                            <p class="project-card__desc">
-                                Platform utilitas konversi tautan video mutakhir yang dikembangkan secara kokoh. Dipercaya melayani ratusan pengguna aktif dengan stabilitas tingkat peladen.
-                            </p>
-                            <a href="#" class="link-action">View Details</a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="section skills">
-            <div class="container skills__container">
-                <div class="skills__header js-animate" data-animation="fade-up">
-                    <span class="section-subtitle">02 / EXPERTISE</span>
-                    <h2 class="section-title section-title--small">Technical Arsenal</h2>
-                    <p class="text-body" style="margin-top: 1.5rem; max-width: 400px;">
-                        Kumpulan teknologi dan peralatan inti yang mendasari sistem web berperforma tinggi.
-                    </p>
-                </div>
-
-                <div class="skills__groups">
-                    <div class="skill-group js-animate" data-animation="fade-up" style="transition-delay: 0.1s;">
-                        <h3 class="skill-group__title">Backend Architecture</h3>
-                        <div class="skill-group__list">
-                            <span class="skill-chip">Python (90%)</span>
-                            <span class="skill-chip">Node.js (75%)</span>
-                            <span class="skill-chip">PHP (74%)</span>
-                        </div>
-                    </div>
-                    
-                    <div class="skill-group js-animate" data-animation="fade-up" style="transition-delay: 0.2s;">
-                        <h3 class="skill-group__title">Frameworks & Environment</h3>
-                        <div class="skill-group__list">
-                            <span class="skill-chip">Flask</span>
-                            <span class="skill-chip">REST APIs</span>
-                            <span class="skill-chip">Git</span>
-                            <span class="skill-chip">Server Config</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="section contact">
-            <div class="container contact__container js-animate" data-animation="fade-up">
-                <span class="section-subtitle" style="text-align: center; display: block;">03 / COLLABORATE</span>
-                <h2 class="contact__title">Get In Touch</h2>
-                <p class="contact__desc">
-                    Apakah Anda memiliki pertanyaan, memerlukan penawaran pembuatan sistem web, atau ingin berkolaborasi?
-                </p>
-                <div class="contact__actions">
-                    <a href="mailto:rendisaputrasaputra389@gmail.com" class="btn btn--primary">Email Me</a>
-                    <a href="https://github.com/rendysaputra22" target="_blank" rel="noopener noreferrer" class="btn btn--outline">GitHub</a>
-                    <a href="https://instagram.com/strange_creatures22" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Instagram</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container footer__container">
-            <div class="footer__copy">
-                &copy; <span id="year">2026</span> Rendy Saputra. All rights reserved.
-            </div>
-            <div class="footer__note">
-                Crafted with intention.
-            </div>
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="section hero">
+      <div class="container">
+        <div class="hero__content">
+          <div class="hero__badge reveal" data-delay="0">
+            <span class="hero__badge-dot"></span>
+            <span>PORTFOLIO — 2026</span>
+          </div>
+          <h1 class="hero__name">
+            <span class="hero__name-line">
+              <span class="reveal-text" data-delay="100">RENDY</span>
+            </span>
+            <span class="hero__name-line">
+              <span class="reveal-text" data-delay="200">SAPUTRA</span>
+            </span>
+          </h1>
+          <p class="hero__tagline reveal" data-delay="300">
+            Solo Web Developer yang berfokus pada fungsionalitas,<br>
+            performa, dan kebersihan kode.
+          </p>
+          <div class="hero__actions reveal" data-delay="400">
+            <a href="#projects" class="btn btn--primary">View Projects</a>
+            <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+          </div>
         </div>
-    </footer>
+      </div>
+      <div class="hero__scroll reveal" data-delay="600" aria-hidden="true">
+        <span class="hero__scroll-text">SCROLL</span>
+        <div class="hero__scroll-track">
+          <div class="hero__scroll-thumb"></div>
+        </div>
+      </div>
+    </section>
 
-    <!-- Scripts -->
-    <script src="js/utils.js"></script>
-    <script src="js/navigation.js"></script>
-    <script src="js/animations.js"></script>
-    <script src="js/projects.js"></script>
-    <script src="js/main.js"></script>
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__number">01</span>
+          <span class="section__label">ABOUT</span>
+        </div>
+        <div class="about__grid">
+          <div class="about__text">
+            <h2 class="about__heading reveal" data-delay="100">
+              Redefining<br>Digital Experiences.
+            </h2>
+            <p class="about__body reveal" data-delay="200">
+              Saya adalah seorang developer web solo yang berfokus pada aspek fungsionalitas, performa, dan kebersihan kode. Saya membangun solusi web yang adaptif, terstruktur dengan rapi, serta siap diimplementasikan untuk berbagai macam skenario kebutuhan.
+            </p>
+          </div>
+          <div class="about__meta">
+            <div class="meta-card reveal" data-delay="150">
+              <span class="meta-card__label">Location</span>
+              <span class="meta-card__value">Indonesia</span>
+            </div>
+            <div class="meta-card reveal" data-delay="200">
+              <span class="meta-card__label">Role</span>
+              <span class="meta-card__value">Solo Developer</span>
+            </div>
+            <div class="meta-card reveal" data-delay="250">
+              <span class="meta-card__label">Focus</span>
+              <span class="meta-card__value">Web Integration &amp; Performance</span>
+            </div>
+            <div class="meta-card reveal" data-delay="300">
+              <span class="meta-card__label">Status</span>
+              <span class="meta-card__value">
+                <span class="status-dot"></span>
+                Available for Projects
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__number">02</span>
+          <span class="section__label">SELECTED WORK</span>
+        </div>
+        <div class="projects__showcase">
+          <!-- Featured Project: MyAnime -->
+          <article class="project-card project-card--featured reveal" data-delay="100">
+            <div class="project-card__visual">
+              <img src="https://i.ibb.co.com/HDnJTB3r/20260628-100614.png" alt="MyAnime.my.id — Anime streaming and database platform" class="project-card__img" loading="lazy">
+              <span class="project-card__label">Featured</span>
+            </div>
+            <div class="project-card__info">
+              <span class="project-card__type">Platform Web</span>
+              <h3 class="project-card__title">MyAnime.my.id</h3>
+              <p class="project-card__desc">
+                Platform pangkalan data dan streaming khusus yang dirancang untuk penggemar anime. Dibangun secara mandiri menawarkan pengalaman penelusuran yang sangat responsif, antarmuka yang bersih, dan latensi minimum.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag">Python</span>
+                <span class="tag">Flask</span>
+                <span class="tag">Streaming UI</span>
+              </div>
+              <a href="https://myanime.my.id" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                Visit Live Site
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+          <!-- Project 2: SampPlay -->
+          <article class="project-card reveal" data-delay="200">
+            <div class="project-card__visual">
+              <img src="https://i.ibb.co.com/GgHjXjv/https-sampplay-my-id.png" alt="SampPlay — Video link converter utility" class="project-card__img" loading="lazy">
+              <span class="project-card__label">Selected</span>
+            </div>
+            <div class="project-card__info">
+              <span class="project-card__type">Web Utility</span>
+              <h3 class="project-card__title">SampPlay</h3>
+              <p class="project-card__desc">
+                Platform utilitas konversi tautan video mutakhir yang dikembangkan secara kokoh. Dipercaya melayani ratusan pengguna aktif dengan stabilitas tingkat peladen.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag">Python Backend</span>
+                <span class="tag">Flask API</span>
+                <span class="tag">700+ Users</span>
+              </div>
+              <a href="https://sampplay.my.id" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                Visit Live Site
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__number">03</span>
+          <span class="section__label">EXPERTISE</span>
+        </div>
+        <h2 class="skills__heading reveal" data-delay="100">Technical Arsenal</h2>
+        <div class="skills__grid">
+          <div class="skill-group reveal" data-delay="100">
+            <h3 class="skill-group__title">
+              <span class="skill-group__icon">⟨/⟩</span>
+              Frontend
+            </h3>
+            <div class="skill-group__pills">
+              <span class="pill">HTML5</span>
+              <span class="pill">CSS3</span>
+              <span class="pill">JavaScript</span>
+            </div>
+          </div>
+          <div class="skill-group reveal" data-delay="150">
+            <h3 class="skill-group__title">
+              <span class="skill-group__icon">⚙</span>
+              Backend
+            </h3>
+            <div class="skill-group__pills">
+              <span class="pill pill--accent">Python</span>
+              <span class="pill">Node.js</span>
+              <span class="pill">PHP</span>
+            </div>
+          </div>
+          <div class="skill-group reveal" data-delay="200">
+            <h3 class="skill-group__title">
+              <span class="skill-group__icon">◈</span>
+              Frameworks
+            </h3>
+            <div class="skill-group__pills">
+              <span class="pill pill--accent">Flask</span>
+              <span class="pill">REST APIs</span>
+              <span class="pill">Express.js</span>
+            </div>
+          </div>
+          <div class="skill-group reveal" data-delay="250">
+            <h3 class="skill-group__title">
+              <span class="skill-group__icon">⊞</span>
+              Tools &amp; Infrastructure
+            </h3>
+            <div class="skill-group__pills">
+              <span class="pill">Git</span>
+              <span class="pill">Linux</span>
+              <span class="pill">Server Config</span>
+              <span class="pill">Nginx</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__number">04</span>
+          <span class="section__label">JOURNEY</span>
+        </div>
+        <h2 class="experience__heading reveal" data-delay="100">Experience &amp; Milestones</h2>
+        <div class="timeline">
+          <div class="timeline__item reveal" data-delay="100">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <span class="timeline__period">2024 — Present</span>
+              <h3 class="timeline__title">Solo Web Developer</h3>
+              <span class="timeline__role">Freelance &amp; Independent Projects</span>
+              <p class="timeline__desc">
+                Merancang, membangun, dan mengoperasikan solusi web secara mandiri — mulai dari konsep hingga deployment. Fokus pada arsitektur Python/Flask, performa tinggi, dan pengalaman pengguna yang optimal.
+              </p>
+            </div>
+          </div>
+          <div class="timeline__item reveal" data-delay="200">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <span class="timeline__period">2024</span>
+              <h3 class="timeline__title">MyAnime.my.id</h3>
+              <span class="timeline__role">Full-Stack Development</span>
+              <p class="timeline__desc">
+                Membangun platform streaming dan database anime dari nol menggunakan Python dan Flask. Platform berjalan dengan latensi minimum dan antarmuka yang sangat responsif.
+              </p>
+            </div>
+          </div>
+          <div class="timeline__item reveal" data-delay="300">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <span class="timeline__period">2024</span>
+              <h3 class="timeline__title">SampPlay — 700+ Active Users</h3>
+              <span class="timeline__role">Backend Architecture &amp; API Design</span>
+              <p class="timeline__desc">
+                Mengembangkan platform utilitas konversi tautan video dengan arsitektur yang kokoh. Berhasil melayani lebih dari 700 pengguna aktif dengan stabilitas server yang tinggi.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="contact__content">
+          <span class="section__number reveal">05</span>
+          <h2 class="contact__heading reveal" data-delay="100">
+            Let's Work<br>Together.
+          </h2>
+          <p class="contact__text reveal" data-delay="200">
+            Apakah Anda memiliki pertanyaan, memerlukan penawaran pembuatan sistem web, atau ingin berkolaborasi? Jangan ragu untuk menghubungi saya.
+          </p>
+          <div class="contact__actions reveal" data-delay="300">
+            <a href="mailto:rendisaputrasaputra389@gmail.com" class="btn btn--primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Send Email
+            </a>
+            <a href="https://github.com/rendysaputra22" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="https://instagram.com/strange_creatures22" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+              Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__brand">Rendy Saputra</span>
+        <span class="footer__note">All rights reserved.</span>
+        <span class="footer__copy">&copy; <span id="year">2026</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
